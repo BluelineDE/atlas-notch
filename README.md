@@ -52,7 +52,9 @@ Use the apps on their own, or connect them to bring your account groups into Not
 
 ## A few practical details
 
-Windows x64. Music controls depend on the media session exposed by your player. Exact server details depend on the game, the server's reachable status service and network permission; status-query or ICMP latency can differ from the game's own ping. Private Minecraft Java servers can supply status/player counts when their status service is reachable and enabled.
+ATLAS Notch 1.1.0 is written in Rust for Windows x64.
+
+Music controls depend on the media session exposed by your player. Exact server details depend on the game, the server's reachable status service and network permission; status-query or ICMP latency can differ from the game's own ping. Private Minecraft Java servers can supply status/player counts when their status service is reachable and enabled.
 
 Some automatic server detection uses the protected ATLAS network service, enabled with one Windows administrator approval. Settings and playtime are stored locally, encrypted for the current Windows user, with up to five encrypted backups.
 
