@@ -8,6 +8,11 @@ Blue and cyan ribbons flex as the bar opens. A soft highlight moves across the g
 
 <p align="center"><img src="media/notch-overview.gif" alt="The real Notch with continuously moving ribbon strands in all three sizes" width="1100"></p>
 
+<p align="center">
+  <a href="https://bluelinede-shop.fourthwall.com/en-eur#top"><img src="media/get-atlas-notch.svg" alt="Get ATLAS Notch here" width="528"></a><br>
+  <strong>US$1.99 · Single purchase · Windows x64</strong>
+</p>
+
 ## Small when you want it. More when you need it.
 
 Keep just your essentials visible, or expand for music controls, game information and PC stats. Build a different layout for each size and arrange your modules in the order that feels right.
@@ -34,12 +39,6 @@ Choose your colours and glass transparency. Place Notch at the top or bottom of 
 Notch saves module changes automatically. When you install version 1.1.0, your layouts and playtime carry over.
 
 <p align="center"><img src="media/module-layout.png" alt="Choose and arrange the modules you want in each Notch layout" width="970"></p>
-
-## Get ATLAS Notch
-
-**US$1.99 · Single purchase**
-
-**[Get ATLAS Notch →](https://bluelinede-shop.fourthwall.com/en-eur#top)**
 
 ## Explore the ATLAS family
 
